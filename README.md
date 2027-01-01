@@ -16,8 +16,6 @@ Utilize broad military and civilian work histories, diverse graduate and profess
 
 ## CONTACTS
 
-* **Phone**: (571)-469-7481
-* **Email**: brenden.d.mcdaniel@outlook.com
 * LinkedIn: @Dax-McDaniel    https://www.linkedin.com/in/Dax-McDaniel
 * Twitter: @Dax_Captain      https://twitter.com/Dax_Captain
 * Github: @CaptainDax        https://github.com/CaptainDax
